@@ -1,12 +1,42 @@
+# --- Python ---
 __pycache__/
 *.py[cod]
-*.egg-info/
-.pytest_cache/
-.ipynb_checkpoints/
-.venv/
-venv/
-.env
-.vscode/
-.idea/
+*$py.class
+*.so
 build/
 dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# --- Environnements ---
+.venv/
+venv/
+env/
+.env
+.conda/
+
+# --- Tests / qualité ---
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# --- Notebooks ---
+.ipynb_checkpoints/
+
+# --- Éditeurs / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Données lourdes (on garde data/meshes/ pour les petits maillages de test) ---
+data/raw/
+data/photos/
+data/output/
+*.ply
+*.glb
+*.usdz
